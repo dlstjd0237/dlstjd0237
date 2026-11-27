@@ -71,11 +71,7 @@
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=dlstjd0237&theme=dracula&border_radius=5&locale=ko)](https://git.io/streak-stats)
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=dlstjd0237&theme=dracula" height="200" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dlstjd0237&theme=dracula&hide_border=true&radius=5" width="100%" />
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dlstjd0237&show=contribs&show_icons=true&theme=dracula&hide_border=true&border_radius=5)](https://github.com/dlstjd0237)
 
 </div>
 
@@ -92,9 +88,7 @@
 <div align="center">
 
 ```
- /\_/\   < 오늘도 잘 굴러가는 빌드 되세요
-( o.o )
- > ^ <
+오늘 하루도 행복하세용
 ```
 
 ![Profile Views](https://komarev.com/ghpvc/?username=dlstjd0237&style=flat-square&color=blueviolet)
