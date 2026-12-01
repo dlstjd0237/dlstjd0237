@@ -81,3 +81,14 @@ section[id] {
 footer {
   padding-top: 40px;
 }
+
+.brand {
+  white-space: nowrap;
+}
+
+/* Four nav links only fit a phone without the name. */
+@media (max-width: 480px) {
+  .brand {
+    display: none;
+  }
+}

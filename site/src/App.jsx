@@ -74,7 +74,7 @@ export default function App() {
     <>
       <header className="topbar" id="top">
         <HStack className="page" paddingBlock={2} gap={3} vAlign="center" hAlign="between">
-          <Text weight="semibold">Inseong Baek</Text>
+          <Text weight="semibold" className="brand">Inseong Baek</Text>
           <HStack as="nav" className="nav" gap={0.5}>
             {NAV.map(([id, label]) => (
               <Button key={id} label={label} variant="ghost" size="sm" href={`#${id}`} />
