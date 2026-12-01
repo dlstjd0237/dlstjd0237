@@ -1,17 +1,17 @@
 import {StrictMode} from 'react';
 import {createRoot} from 'react-dom/client';
 import {Theme} from '@astryxdesign/core/theme';
-import {butterTheme} from '@astryxdesign/theme-butter/built';
+import {neutralTheme} from '@astryxdesign/theme-neutral/built';
 import '@astryxdesign/core/reset.css';
 import '@astryxdesign/core/astryx.css';
-import '@astryxdesign/theme-butter/theme.css';
-import '@astryxdesign/theme-butter/fonts.css';
+import '@astryxdesign/theme-neutral/theme.css';
+import '@astryxdesign/theme-neutral/fonts.css';
 import './app.css';
 import App from './App.jsx';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Theme theme={butterTheme}>
+    <Theme theme={neutralTheme}>
       <App />
     </Theme>
   </StrictMode>,
